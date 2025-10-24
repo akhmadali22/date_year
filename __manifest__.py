@@ -3,7 +3,7 @@
 {
     "name": "Date Year Widget",
     'summary': "Module for year picker 💫",
-    'description': "How to use:\n 1. Add widget='date_year' on date field in form view.\n 2. Enjoy year picker widget 🎉",
+    'description': "How to use:\n 1. Add widget='date_year' on char field in form view.\n 2. Enjoy year picker widget 🎉",
     "author": "Akhmad Ali",
     "category": "Web",
     'version': '17.0.1',
